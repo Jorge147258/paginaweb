@@ -17,8 +17,33 @@ body{
 }
 
 h1,h2,h3{
+    grid-area: header;
     font-weight: bold;
     margin-bottom: 1rem;
     color: #006400;
 }
 
+
+header p {
+    color : #d4edda;
+    font-style: italic;
+}
+
+nav{
+    grid-area: nav;
+    background-color: #2e8b57;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 1rem;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+}
