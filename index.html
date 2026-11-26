@@ -8,13 +8,13 @@
 </head>
 <body>
 
-
+    <!-- CABECERA -->
     <header>
         <h1>Festival Tamadaba 2027</h1>
         <p>Música y cultura en Arucas, Gran Canaria</p>
     </header>
 
-
+    <!-- NAVEGACIÓN -->
     <nav>
         <a href="#inicio">Inicio</a>
         <a href="#artistas">Artistas</a>
@@ -22,19 +22,17 @@
         <a href="#inscripcion">Inscripción</a>
     </nav>
 
-   
+    <!-- CONTENIDO PRINCIPAL -->
     <main>
 
-      
         <section id="inicio">
             <h2>Bienvenidos al Festival</h2>
             <p>El <strong>Festival Tamadaba</strong> es el encuentro anual de música folklórica y moderna en Arucas.</p>
             <figure>
-                <img src="a.jpg" alt="Escenario principal del festival"  style="width: 45%;">
+                <img src="a.jpg" alt="Escenario principal del festival">
                 <figcaption>El escenario principal en Arucas será en el parque central</figcaption>
             </figure>
         </section>
-
 
         <section id="artistas">
             <h2>Artistas Destacados</h2>
@@ -42,19 +40,19 @@
             <article>
                 <h3>Grupo Islas</h3>
                 <p>Música tradicional canaria con un toque moderno.</p>
-                <img src="1.jpg" alt="Foto del grupo musical Islas"  style="width: 25%;">
+                <img src="1.jpg" alt="Foto del grupo musical Islas">
             </article>
 
             <article>
                 <h3>Laura Vocal</h3>
                 <p>Cantante solista con un estilo pop-fusión.</p>
-                <img src="LAURA.jpg" alt="Foto de la cantante Laura Vocal" style="width: 25%;">
+                <img src="LAURA.jpg" alt="Foto de la cantante Laura Vocal">
             </article>
 
             <article>
                 <h3>DJ Juako</h3>
                 <p>Especialista en ritmos electrónicos para cerrar la noche.</p>
-                <img src="juacko.jpg" alt="Foto del DJ juacko" style="width: 25%;">
+                <img src="juacko.jpg" alt="Foto del DJ juacko">
             </article>
         </section>
 
@@ -111,38 +109,11 @@
             </table>
         </section>
 
-        <section>
-            <h2>Información Práctica</h2>
-
-            <h3>Recomendaciones</h3>
-            <ol>
-                <li>Llega con antelación para aparcar.</li>
-                <li>Lleva dinero en efectivo para las tiendas.</li>
-                <li>Respeta los horarios de ruido.</li>
-            </ol>
-
-            <h3>Servicios</h3>
-            <ul>
-                <li>Parking gratuito</li>
-                <li>Puntos de agua</li>
-                <li>Primeros auxilios</li>
-                <li>Acceso para sillas de ruedas</li>
-            </ul>
-
-            <aside>
-                <h3>Normas Importantes</h3>
-                <p>Prohibido el acceso con animales (salvo asistencia). Cierre: 23:00.</p>
-            </aside>
-        </section>
-
-        <section>
-            <h2>Política de Privacidad</h2>
-            <p>Los datos recogidos (nombre, email, teléfono) se usan solo para gestionar tu inscripción. Puedes pedir su borrado escribiendo a festival@arucas.es.</p>
-        </section>
-
         <section id="inscripcion">
             <h2>Inscripción</h2>
             <p>Rellena el formulario para reservar tu plaza.</p>
+
+            <form action="URL_DE_TU_WEBHOOK" method="POST">
 
                 <fieldset>
                     <legend>Datos Personales</legend>
@@ -188,18 +159,44 @@
                 <fieldset>
                     <legend>Comentarios</legend>
                     <label for="comentarios">Escribe aquí tus dudas:</label>
-                    <input type="text" id="comentarios" name="comentarios" placeholder="Escribe aquí tus dudas">
+                    <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escribe aquí tus dudas"></textarea>
                 </fieldset>
 
                 <button type="submit">Enviar Inscripción</button>
-                
+
             </form>
         </section>
 
     </main>
 
+    <aside id="info">
+        <h2>Información Práctica</h2>
+
+        <h3>Recomendaciones</h3>
+        <ol>
+            <li>Llega con antelación para aparcar.</li>
+            <li>Lleva dinero en efectivo para las tiendas.</li>
+            <li>Respeta los horarios de ruido.</li>
+        </ol>
+
+        <h3>Servicios</h3>
+        <ul>
+            <li>Parking gratuito</li>
+            <li>Puntos de agua</li>
+            <li>Primeros auxilios</li>
+            <li>Acceso para sillas de ruedas</li>
+        </ul>
+
+        <h3>Normas Importantes</h3>
+        <p>Prohibido el acceso con animales (salvo asistencia). Cierre: 23:00.</p>
+
+        <h3>Política de Privacidad</h3>
+        <p>Los datos recogidos (nombre, email, teléfono) se usan solo para gestionar tu inscripción. Puedes pedir su borrado escribiendo a festival@arucas.es.</p>
+    </aside>
+
+    <!-- PIE -->
     <footer>
-        <p> 2027 Festival Tamadaba - Arucas</p>
+        <p>© 2027 Festival Tamadaba - Arucas</p>
         <p>
             <a href="https://facebook.com" target="_blank">Facebook</a> |
             <a href="https://instagram.com" target="_blank">Instagram</a>
